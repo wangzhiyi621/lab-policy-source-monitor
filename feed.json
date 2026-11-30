@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-11-23T11:34:06+08:00",
+  "checkedOn": "2026-11-30T11:42:12+08:00",
   "mode": "github-scheduled",
   "trigger": "scheduled",
   "baseline": false,
@@ -17,23 +17,23 @@
     {
       "name": "国家医保局 · 立项指南",
       "url": "https://www.nhsa.gov.cn/col/col201/index.html",
-      "state": "success",
-      "count": 41,
-      "detail": "仅检查当前目录响应"
+      "state": "failed",
+      "count": 0,
+      "detail": "读取失败：URLError；不能据此判断无更新"
     },
     {
       "name": "国家医保局 · 政策解读",
       "url": "https://www.nhsa.gov.cn/col/col202/index.html",
-      "state": "success",
-      "count": 19,
-      "detail": "仅检查当前目录响应"
+      "state": "failed",
+      "count": 0,
+      "detail": "读取失败：URLError；不能据此判断无更新"
     },
     {
       "name": "国家医保局 · 医保动态",
       "url": "https://www.nhsa.gov.cn/col/col14/index.html",
-      "state": "success",
-      "count": 45,
-      "detail": "仅检查当前目录响应"
+      "state": "failed",
+      "count": 0,
+      "detail": "读取失败：URLError；不能据此判断无更新"
     },
     {
       "name": "国家卫健委 · 卫生健康标准",
@@ -110,7 +110,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 886-2026",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-11-30T11:42:12+08:00"
     },
     {
       "title": "临床检验结果互认的基本技术条件及质量指标",
@@ -119,7 +119,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 885-2026",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-11-30T11:42:12+08:00"
     },
     {
       "title": "临床常用生化检验项目参考区间第9部分：血清C-反应蛋白、前白蛋白、转铁蛋白、β2-微球蛋白",
@@ -128,7 +128,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 404.9-2026",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-11-30T11:42:12+08:00"
     },
     {
       "title": "临床常用免疫学检验项目参考区间第2部分：血清甲胎蛋白、癌胚抗原、糖链抗原19-9、糖链抗原15-3、糖链抗原125",
@@ -137,7 +137,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 645.2-2026",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-11-30T11:42:12+08:00"
     },
     {
       "title": "临床常用免疫学检验项目参考区间第1部分：血清免疫球蛋白G、免疫球蛋白A、免疫球蛋白M、补体3、补体4",
@@ -146,7 +146,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 645.1-2026",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-11-30T11:42:12+08:00"
     },
     {
       "title": "临床检验定量测定室内质量控制标准",
@@ -155,7 +155,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 641-2026",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-11-30T11:42:12+08:00"
     },
     {
       "title": "临床微生物学检验标本的采集和转运标准",
@@ -164,7 +164,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 640-2026",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-11-30T11:42:12+08:00"
     },
     {
       "title": "医疗服务价格项目立项指南解读辅导（第12期）",
@@ -203,7 +203,7 @@
       "observedOn": "2026-11-23T11:34:06+08:00"
     }
   ],
-  "relevantItemsCheckedOn": "2026-11-23T11:34:06+08:00",
+  "relevantItemsCheckedOn": "2026-11-30T11:42:12+08:00",
   "announcementItems": [
     {
       "title": "国卫通〔2026〕10号",
@@ -326,44 +326,11 @@
       "effective": ""
     }
   ],
-  "announcementItemsCheckedOn": "2026-11-23T11:34:06+08:00",
+  "announcementItemsCheckedOn": "2026-11-30T11:42:12+08:00",
   "versionCandidates": [],
   "versionCandidatesCompleteOn": "",
-  "newItems": [
-    {
-      "title": "广西持续调整医疗服务价格赋能公立医院良性运转",
-      "url": "https://www.nhsa.gov.cn/art/2026/11/20/art_14_23484.html",
-      "published": "2026-11-20",
-      "directory": "国家医保局 · 医保动态",
-      "code": "",
-      "effective": ""
-    },
-    {
-      "title": "深化医疗服务价格改革 促进医疗服务高质量发展",
-      "url": "https://www.nhsa.gov.cn/art/2026/11/19/art_14_23469.html",
-      "published": "2026-11-19",
-      "directory": "国家医保局 · 医保动态",
-      "code": "",
-      "effective": ""
-    },
-    {
-      "title": "统筹基金安全·医院运转·群众负担 湖南调整优化医疗服务价格",
-      "url": "https://www.nhsa.gov.cn/art/2026/11/17/art_14_23414.html",
-      "published": "2026-11-17",
-      "directory": "国家医保局 · 医保动态",
-      "code": "",
-      "effective": ""
-    },
-    {
-      "title": "各地医保持续调整优化医疗服务价格",
-      "url": "https://www.nhsa.gov.cn/art/2026/11/16/art_14_23391.html",
-      "published": "2026-11-16",
-      "directory": "国家医保局 · 医保动态",
-      "code": "",
-      "effective": ""
-    }
-  ],
-  "newCount": 4,
+  "newItems": [],
+  "newCount": 0,
   "knownUrls": [
     "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=4F772AEE9D8DB8A4E06397BE0A0AF675",
     "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=4F772AEE9D8EB8A4E06397BE0A0AF675",
