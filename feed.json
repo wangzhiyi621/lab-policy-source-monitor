@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-11-30T11:42:12+08:00",
+  "checkedOn": "2026-12-07T20:02:10+08:00",
   "mode": "github-scheduled",
   "trigger": "scheduled",
   "baseline": false,
@@ -17,23 +17,23 @@
     {
       "name": "国家医保局 · 立项指南",
       "url": "https://www.nhsa.gov.cn/col/col201/index.html",
-      "state": "failed",
-      "count": 0,
-      "detail": "读取失败：URLError；不能据此判断无更新"
+      "state": "success",
+      "count": 41,
+      "detail": "仅检查当前目录响应"
     },
     {
       "name": "国家医保局 · 政策解读",
       "url": "https://www.nhsa.gov.cn/col/col202/index.html",
-      "state": "failed",
-      "count": 0,
-      "detail": "读取失败：URLError；不能据此判断无更新"
+      "state": "success",
+      "count": 19,
+      "detail": "仅检查当前目录响应"
     },
     {
       "name": "国家医保局 · 医保动态",
       "url": "https://www.nhsa.gov.cn/col/col14/index.html",
-      "state": "failed",
-      "count": 0,
-      "detail": "读取失败：URLError；不能据此判断无更新"
+      "state": "success",
+      "count": 45,
+      "detail": "仅检查当前目录响应"
     },
     {
       "name": "国家卫健委 · 卫生健康标准",
@@ -45,9 +45,9 @@
     {
       "name": "卫生健康标准网 · 发布通告",
       "url": "https://wsbz.nhc.gov.cn/wsbzw/BzcxAction.do?dispatch=bzgg&flag=7",
-      "state": "success",
-      "count": 15,
-      "detail": "仅检查最新公告列表第一页；替代关系仍需打开正文核对"
+      "state": "failed",
+      "count": 0,
+      "detail": "读取失败：HTTP 502；不能据此判断无更新"
     },
     {
       "name": "全国标准信息公共服务平台 · WS/T近期检索",
@@ -59,13 +59,49 @@
   ],
   "relevantItems": [
     {
+      "title": "推进医疗服务价格调整 突出劳务价值促进医疗机构良性运转",
+      "url": "https://www.nhsa.gov.cn/art/2026/12/1/art_14_23561.html",
+      "published": "2026-12-01",
+      "directory": "国家医保局 · 医保动态",
+      "code": "",
+      "effective": "",
+      "observedOn": "2026-12-07T20:02:10+08:00"
+    },
+    {
+      "title": "福建莆田坚持“调机制、优比价、强基层”优化医疗服务价格体系",
+      "url": "https://www.nhsa.gov.cn/art/2026/11/27/art_14_23538.html",
+      "published": "2026-11-27",
+      "directory": "国家医保局 · 医保动态",
+      "code": "",
+      "effective": "",
+      "observedOn": "2026-12-07T20:02:10+08:00"
+    },
+    {
+      "title": "药学类医疗服务价格项目立项指南全面落地",
+      "url": "https://www.nhsa.gov.cn/art/2026/11/25/art_14_23519.html",
+      "published": "2026-11-25",
+      "directory": "国家医保局 · 医保动态",
+      "code": "",
+      "effective": "",
+      "observedOn": "2026-12-07T20:02:10+08:00"
+    },
+    {
+      "title": "河北持续优化医疗服务价格做好“加减法”，算清“三本账”",
+      "url": "https://www.nhsa.gov.cn/art/2026/11/24/art_14_23507.html",
+      "published": "2026-11-24",
+      "directory": "国家医保局 · 医保动态",
+      "code": "",
+      "effective": "",
+      "observedOn": "2026-12-07T20:02:10+08:00"
+    },
+    {
       "title": "广西持续调整医疗服务价格赋能公立医院良性运转",
       "url": "https://www.nhsa.gov.cn/art/2026/11/20/art_14_23484.html",
       "published": "2026-11-20",
       "directory": "国家医保局 · 医保动态",
       "code": "",
       "effective": "",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "深化医疗服务价格改革 促进医疗服务高质量发展",
@@ -74,7 +110,7 @@
       "directory": "国家医保局 · 医保动态",
       "code": "",
       "effective": "",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "统筹基金安全·医院运转·群众负担 湖南调整优化医疗服务价格",
@@ -83,7 +119,7 @@
       "directory": "国家医保局 · 医保动态",
       "code": "",
       "effective": "",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "各地医保持续调整优化医疗服务价格",
@@ -92,7 +128,7 @@
       "directory": "国家医保局 · 医保动态",
       "code": "",
       "effective": "",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "各地密集发布立项指南对接落地映射关系",
@@ -101,7 +137,7 @@
       "directory": "国家医保局 · 立项指南",
       "code": "",
       "effective": "",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "临床检验常用项目名称及代码",
@@ -110,7 +146,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 886-2026",
-      "observedOn": "2026-11-30T11:42:12+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "临床检验结果互认的基本技术条件及质量指标",
@@ -119,7 +155,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 885-2026",
-      "observedOn": "2026-11-30T11:42:12+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "临床常用生化检验项目参考区间第9部分：血清C-反应蛋白、前白蛋白、转铁蛋白、β2-微球蛋白",
@@ -128,7 +164,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 404.9-2026",
-      "observedOn": "2026-11-30T11:42:12+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "临床常用免疫学检验项目参考区间第2部分：血清甲胎蛋白、癌胚抗原、糖链抗原19-9、糖链抗原15-3、糖链抗原125",
@@ -137,7 +173,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 645.2-2026",
-      "observedOn": "2026-11-30T11:42:12+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "临床常用免疫学检验项目参考区间第1部分：血清免疫球蛋白G、免疫球蛋白A、免疫球蛋白M、补体3、补体4",
@@ -146,7 +182,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 645.1-2026",
-      "observedOn": "2026-11-30T11:42:12+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "临床检验定量测定室内质量控制标准",
@@ -155,7 +191,7 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 641-2026",
-      "observedOn": "2026-11-30T11:42:12+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     },
     {
       "title": "临床微生物学检验标本的采集和转运标准",
@@ -164,46 +200,10 @@
       "effective": "2026-11-01",
       "directory": "全国标准信息公共服务平台 · WS/T近期检索",
       "code": "WS/T 640-2026",
-      "observedOn": "2026-11-30T11:42:12+08:00"
-    },
-    {
-      "title": "医疗服务价格项目立项指南解读辅导（第12期）",
-      "url": "https://www.nhsa.gov.cn/art/2026/5/7/art_202_20417.html",
-      "published": "2026-05-07",
-      "directory": "国家医保局 · 政策解读",
-      "code": "",
-      "effective": "",
-      "observedOn": "2026-11-23T11:34:06+08:00"
-    },
-    {
-      "title": "医疗服务价格项目立项指南解读辅导（第11期）",
-      "url": "https://www.nhsa.gov.cn/art/2026/5/7/art_202_20416.html",
-      "published": "2026-05-07",
-      "directory": "国家医保局 · 政策解读",
-      "code": "",
-      "effective": "",
-      "observedOn": "2026-11-23T11:34:06+08:00"
-    },
-    {
-      "title": "医疗服务价格项目立项指南解读辅导（第10期）",
-      "url": "https://www.nhsa.gov.cn/art/2026/2/26/art_202_19740.html",
-      "published": "2026-02-26",
-      "directory": "国家医保局 · 政策解读",
-      "code": "",
-      "effective": "",
-      "observedOn": "2026-11-23T11:34:06+08:00"
-    },
-    {
-      "title": "医疗服务价格项目立项指南解读辅导（第9期）",
-      "url": "https://www.nhsa.gov.cn/art/2026/2/26/art_202_19739.html",
-      "published": "2026-02-26",
-      "directory": "国家医保局 · 政策解读",
-      "code": "",
-      "effective": "",
-      "observedOn": "2026-11-23T11:34:06+08:00"
+      "observedOn": "2026-12-07T20:02:10+08:00"
     }
   ],
-  "relevantItemsCheckedOn": "2026-11-30T11:42:12+08:00",
+  "relevantItemsCheckedOn": "2026-12-07T20:02:10+08:00",
   "announcementItems": [
     {
       "title": "国卫通〔2026〕10号",
@@ -329,8 +329,41 @@
   "announcementItemsCheckedOn": "2026-11-30T11:42:12+08:00",
   "versionCandidates": [],
   "versionCandidatesCompleteOn": "",
-  "newItems": [],
-  "newCount": 0,
+  "newItems": [
+    {
+      "title": "推进医疗服务价格调整 突出劳务价值促进医疗机构良性运转",
+      "url": "https://www.nhsa.gov.cn/art/2026/12/1/art_14_23561.html",
+      "published": "2026-12-01",
+      "directory": "国家医保局 · 医保动态",
+      "code": "",
+      "effective": ""
+    },
+    {
+      "title": "福建莆田坚持“调机制、优比价、强基层”优化医疗服务价格体系",
+      "url": "https://www.nhsa.gov.cn/art/2026/11/27/art_14_23538.html",
+      "published": "2026-11-27",
+      "directory": "国家医保局 · 医保动态",
+      "code": "",
+      "effective": ""
+    },
+    {
+      "title": "药学类医疗服务价格项目立项指南全面落地",
+      "url": "https://www.nhsa.gov.cn/art/2026/11/25/art_14_23519.html",
+      "published": "2026-11-25",
+      "directory": "国家医保局 · 医保动态",
+      "code": "",
+      "effective": ""
+    },
+    {
+      "title": "河北持续优化医疗服务价格做好“加减法”，算清“三本账”",
+      "url": "https://www.nhsa.gov.cn/art/2026/11/24/art_14_23507.html",
+      "published": "2026-11-24",
+      "directory": "国家医保局 · 医保动态",
+      "code": "",
+      "effective": ""
+    }
+  ],
+  "newCount": 4,
   "knownUrls": [
     "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=4F772AEE9D8DB8A4E06397BE0A0AF675",
     "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=4F772AEE9D8EB8A4E06397BE0A0AF675",
@@ -485,7 +518,21 @@
     "https://www.nhsa.gov.cn/art/2026/11/20/art_14_23484.html",
     "https://www.nhsa.gov.cn/art/2026/11/20/art_14_23486.html",
     "https://www.nhsa.gov.cn/art/2026/11/21/art_14_23494.html",
+    "https://www.nhsa.gov.cn/art/2026/11/23/art_14_23496.html",
+    "https://www.nhsa.gov.cn/art/2026/11/23/art_14_23498.html",
+    "https://www.nhsa.gov.cn/art/2026/11/24/art_14_23507.html",
+    "https://www.nhsa.gov.cn/art/2026/11/24/art_14_23515.html",
+    "https://www.nhsa.gov.cn/art/2026/11/24/art_14_23517.html",
+    "https://www.nhsa.gov.cn/art/2026/11/25/art_14_23519.html",
+    "https://www.nhsa.gov.cn/art/2026/11/25/art_14_23527.html",
+    "https://www.nhsa.gov.cn/art/2026/11/26/art_14_23530.html",
+    "https://www.nhsa.gov.cn/art/2026/11/26/art_14_23532.html",
+    "https://www.nhsa.gov.cn/art/2026/11/27/art_14_23536.html",
+    "https://www.nhsa.gov.cn/art/2026/11/27/art_14_23538.html",
+    "https://www.nhsa.gov.cn/art/2026/11/27/art_14_23542.html",
     "https://www.nhsa.gov.cn/art/2026/11/3/art_14_23288.html",
+    "https://www.nhsa.gov.cn/art/2026/11/30/art_14_23553.html",
+    "https://www.nhsa.gov.cn/art/2026/11/30/art_14_23556.html",
     "https://www.nhsa.gov.cn/art/2026/11/5/art_14_23301.html",
     "https://www.nhsa.gov.cn/art/2026/11/5/art_14_23303.html",
     "https://www.nhsa.gov.cn/art/2026/11/5/art_14_23310.html",
@@ -494,6 +541,17 @@
     "https://www.nhsa.gov.cn/art/2026/11/7/art_14_23329.html",
     "https://www.nhsa.gov.cn/art/2026/11/9/art_14_23332.html",
     "https://www.nhsa.gov.cn/art/2026/11/9/art_14_23334.html",
+    "https://www.nhsa.gov.cn/art/2026/12/1/art_14_23559.html",
+    "https://www.nhsa.gov.cn/art/2026/12/1/art_14_23561.html",
+    "https://www.nhsa.gov.cn/art/2026/12/2/art_14_23564.html",
+    "https://www.nhsa.gov.cn/art/2026/12/2/art_14_23566.html",
+    "https://www.nhsa.gov.cn/art/2026/12/2/art_14_23581.html",
+    "https://www.nhsa.gov.cn/art/2026/12/4/art_14_23593.html",
+    "https://www.nhsa.gov.cn/art/2026/12/4/art_14_23596.html",
+    "https://www.nhsa.gov.cn/art/2026/12/5/art_14_23601.html",
+    "https://www.nhsa.gov.cn/art/2026/12/6/art_14_23604.html",
+    "https://www.nhsa.gov.cn/art/2026/12/7/art_14_23608.html",
+    "https://www.nhsa.gov.cn/art/2026/12/7/art_14_23610.html",
     "https://www.nhsa.gov.cn/art/2026/2/11/art_14_19654.html",
     "https://www.nhsa.gov.cn/art/2026/2/11/art_14_19656.html",
     "https://www.nhsa.gov.cn/art/2026/2/26/art_202_19735.html",
